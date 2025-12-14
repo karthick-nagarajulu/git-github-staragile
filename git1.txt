@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hi added from main branch
+=======
+hi i am updated from feature branch
+>>>>>>> db72b11 (added from feature)
