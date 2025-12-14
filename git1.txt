@@ -1,1 +1,1 @@
-add a new line --testing purpose
+hi welcome to git  And today i am trying to explain step by step about project
